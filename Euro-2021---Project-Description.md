@@ -15,7 +15,7 @@ The next step is feature engineering. I created a join to merge the FIFA coeffic
 
 The model I decided upon was a logistical regression. My reasoning was that logistic regression performs well on smaller dimensionality datasets without overfitting. My sample size is smaller than most. Also, according to numerous sources and articles online, logistic regression is the preferred model used in sports data science.
 	
-* Round of 16
+**Round of 16**
 Belgium defeats Switzerland
 Italy defeats Austria
 France defeats Russia
@@ -24,15 +24,18 @@ Spain defeats Czech Republic
 Portugal defeats England
 Netherlands defeats Germany
 Switzerland defeats Denmark
-* Quarter Finals
+
+**Quarter Finals**
 Belgium defeats Italy
 France defeats Croatia
 Spain defeats Portugal
 Netherlands defeats Denmark
-* Semi Finals
+
+**Semi Finals**
 Belgium defeats France
 Spain defeats Netherlands
-* Final
+
+**Final**
 Belgium defeats Spain
 
 In my original presentation, my prediction was a final between Italy and England, with Italy as the winner. However, since then I have adjusted my parameters and came to the conclusion that Belgium will win. The reason is that my adjusted model puts more weight on recent form and qualifying performance, and less weight on historical results. Belgium is historically a small footballing nation, but they are currently on top of the FIFA coefficient rankings, and have some of the best performance score in the qualifiers (with a very high expected goal difference and points per game average).  On the other hand, historical giants like Germany and Italy have not gone as far in the tournament as one would expect because their current form (particularly Germany) has not been very good. In the case of Italy, they were unlucky to face Belgium in the quarter finals. In general, in general the countries with the better teams are expected to go further in my model, which is about what you would expect.
